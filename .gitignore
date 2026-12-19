@@ -1,0 +1,38 @@
+# Ortam değişkenleri ve API anahtarları
+.env
+.env.*
+!.env.example
+
+# Kişisel veri, ayarlar ve hafıza
+ayarlar.json
+hafiza.json
+harcamalar.json
+ekran_suresi.json
+ekran_kurallari.json
+saglik_gecmisi.json
+notlar.txt
+
+# Atomik yazma geçici dosyaları ve loglar
+*.tmp
+jarvis.log*
+
+# Üretilen raporlar, ekran görüntüleri ve ses dosyaları
+raporlar/
+Jarvis_Ekran_*.png
+*.mp3
+*.wav
+
+# Büyük model dosyaları
+hand_landmarker.task
+
+# Sanal ortam ve Python önbelleği
+venv/
+__pycache__/
+*.py[cod]
+*.pyd
+
+# IDE ve Windows sistem dosyaları
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
